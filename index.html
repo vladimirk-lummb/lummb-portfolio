@@ -14,7 +14,6 @@
   <meta property="og:description" content="8+ лет в коммерческом дизайне: айдентика, web, motion, AI. Открыт для новых проектов и фултайма.">
   <meta property="og:image" content="https://mir-s3-cdn-cf.behance.net/projects/404/c1d2e7224381599.Y3JvcCwxMDIyLDc5OSwxODksNTYx.png">
   <meta property="og:site_name" content="lummb portfolio">
-  <meta name="twitter:card" content="summary_large_image">
 
   <script type="application/ld+json">
   {
@@ -23,15 +22,9 @@
     "name": "Владимир Кленин",
     "alternateName": "lummb",
     "jobTitle": "Мультидисциплинарный дизайнер",
-    "description": "Графический, Web, Motion и AI-дизайнер с 8+ годами опыта.",
     "email": "lumbmgmt@gmail.com",
     "url": "https://vladimirk-lummb.github.io/lummb-portfolio/",
-    "sameAs": [
-      "https://t.me/weirdlummb",
-      "https://www.behance.net/vladimirlummb",
-      "https://instagram.com/gallarados",
-      "https://soundcloud.com/lummb"
-    ]
+    "sameAs": ["https://t.me/weirdlummb", "https://www.behance.net/vladimirlummb", "https://instagram.com/gallarados"]
   }
   </script>
 
@@ -46,40 +39,32 @@
       --bg: #faf7f2;
       --bg-alt: #f3eee6;
       --bg-dark: #0a0a0a;
-
       --ink: #0a0a0a;
       --ink-mid: #2a2a2a;
       --ink-dim: #57534e;
       --ink-faint: #a8a29e;
       --ink-inverse: #faf7f2;
-
       --line: rgba(10, 10, 10, 0.08);
       --line-mid: rgba(10, 10, 10, 0.14);
       --line-strong: rgba(10, 10, 10, 0.24);
       --line-inverse: rgba(250, 247, 242, 0.12);
-
       --accent: #ea580c;
       --accent-hover: #c2410c;
       --accent-soft: rgba(234, 88, 12, 0.1);
-
       --green: #15803d;
       --green-soft: rgba(21, 128, 61, 0.12);
-
       --radius-sm: 12px;
       --radius: 18px;
       --radius-lg: 24px;
       --radius-pill: 999px;
-
       --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
       --font-display: 'Manrope', 'Inter', sans-serif;
-
       --nav-h: 72px;
       --container: 1180px;
       --section-y: 120px;
     }
 
-    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
-
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; overflow-x: clip; }
     body {
       font-family: var(--font-sans);
       background: var(--bg);
@@ -87,16 +72,12 @@
       line-height: 1.5;
       -webkit-font-smoothing: antialiased;
       -moz-osx-font-smoothing: grayscale;
-      /* ВАЖНО: убираем overflow-x:hidden с body — он ломал anchor-scroll.
-         Горизонтальный overflow контролируем на html. */
       overflow-x: clip;
     }
-    html { overflow-x: clip; }
 
     img { max-width: 100%; display: block; }
     a { color: inherit; text-decoration: none; }
     button { font-family: inherit; cursor: pointer; border: none; background: none; color: inherit; }
-
     :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
     ::selection { background: var(--accent); color: white; }
 
@@ -110,47 +91,39 @@
     }
     .skip-link:focus { top: 16px; }
 
-    /* ============ ФИКС ЯКОРЕЙ: отступ под фикс-навигацию ============ */
     #hero, #about, #projects, #experience, #contact {
       scroll-margin-top: calc(var(--nav-h) + 8px);
     }
 
-    /* ============ BUTTONS ============ */
+    /* BUTTONS */
     .btn {
       display: inline-flex; align-items: center; justify-content: center; gap: 8px;
       padding: 14px 28px; border-radius: var(--radius-pill);
       font-size: 15px; font-weight: 600; letter-spacing: -0.01em;
-      transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease,
-                  border-color 0.2s ease, box-shadow 0.2s ease;
+      transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease, border-color 0.2s ease;
       border: 1px solid transparent; cursor: pointer; white-space: nowrap;
     }
     .btn svg { width: 16px; height: 16px; transition: transform 0.2s ease; }
     .btn:hover svg { transform: translate(2px, -2px); }
-
     .btn-primary { background: var(--ink); color: var(--bg); }
     .btn-primary:hover { background: var(--accent); color: white; transform: translateY(-1px); }
-
     .btn-secondary { background: transparent; color: var(--ink); border-color: var(--line-strong); }
     .btn-secondary:hover { background: var(--ink); color: var(--bg); border-color: var(--ink); }
-
     .btn-accent { background: var(--accent); color: white; }
     .btn-accent:hover { background: var(--accent-hover); transform: translateY(-1px); }
-
     .btn-inverse { background: var(--bg); color: var(--ink); }
     .btn-inverse:hover { background: var(--accent); color: white; transform: translateY(-1px); }
-
     .btn-ghost-inverse { background: transparent; color: var(--ink-inverse); border-color: var(--line-inverse); }
     .btn-ghost-inverse:hover { background: var(--ink-inverse); color: var(--bg-dark); border-color: var(--ink-inverse); }
-
     .btn-sm { padding: 10px 20px; font-size: 14px; }
 
-    /* ============ STATUS BADGE ============ */
+    /* STATUS BADGE */
     .status-badge {
       display: inline-flex; align-items: center; gap: 10px;
       padding: 8px 16px; border-radius: var(--radius-pill);
       background: var(--green-soft); border: 1px solid rgba(21, 128, 61, 0.25);
       color: var(--green); font-size: 13px; font-weight: 600;
-      letter-spacing: -0.005em; transition: background 0.2s ease;
+      transition: background 0.2s ease;
     }
     .status-badge:hover { background: rgba(21, 128, 61, 0.18); }
     .status-dot {
@@ -161,19 +134,13 @@
       content: ''; position: absolute; inset: -4px; border-radius: 50%;
       border: 1px solid var(--green); animation: pulse 1.8s ease-out infinite;
     }
-    @keyframes pulse {
-      0% { transform: scale(0.8); opacity: 0.8; }
-      100% { transform: scale(2); opacity: 0; }
-    }
-    .status-badge-dark {
-      background: rgba(94, 255, 154, 0.1); border-color: rgba(94, 255, 154, 0.25);
-      color: #5eff9a;
-    }
+    @keyframes pulse { 0% { transform: scale(0.8); opacity: 0.8; } 100% { transform: scale(2); opacity: 0; } }
+    .status-badge-dark { background: rgba(94, 255, 154, 0.1); border-color: rgba(94, 255, 154, 0.25); color: #5eff9a; }
     .status-badge-dark:hover { background: rgba(94, 255, 154, 0.15); }
     .status-badge-dark .status-dot { background: #5eff9a; }
     .status-badge-dark .status-dot::after { border-color: #5eff9a; }
 
-    /* ============ SECTION HEAD ============ */
+    /* SECTION HEAD */
     .eyebrow {
       display: inline-flex; align-items: center; gap: 8px;
       font-size: 13px; font-weight: 600; letter-spacing: 0.04em;
@@ -189,7 +156,7 @@
     }
     .section-head p { margin-top: 16px; font-size: 17px; color: var(--ink-dim); line-height: 1.6; max-width: 60ch; }
 
-    /* ============ NAV ============ */
+    /* NAV */
     .nav {
       position: fixed; top: 0; left: 0; right: 0; height: var(--nav-h); z-index: 100;
       background: rgba(250, 247, 242, 0.85);
@@ -220,7 +187,6 @@
     .nav-links a:hover, .nav-links a.active { color: var(--ink); background: var(--accent-soft); }
     .nav-actions { display: flex; align-items: center; gap: 8px; }
 
-    /* ============ NAV DROPDOWN (кнопка "Связаться") ============ */
     .nav-cta-wrap { position: relative; }
     .nav-dropdown {
       position: absolute; top: calc(100% + 12px); right: 0;
@@ -258,8 +224,7 @@
     .mobile-menu {
       position: fixed; inset: var(--nav-h) 0 0 0; z-index: 99;
       background: var(--bg); padding: 40px 24px;
-      opacity: 0; visibility: hidden;
-      pointer-events: none;   /* ФИКС: закрытое меню не перехватывает клики */
+      opacity: 0; visibility: hidden; pointer-events: none;
       transition: opacity 0.25s ease, visibility 0.25s ease;
     }
     .mobile-menu.open { opacity: 1; visibility: visible; pointer-events: auto; }
@@ -270,7 +235,7 @@
       letter-spacing: -0.02em; border-bottom: 1px solid var(--line);
     }
 
-    /* ============ HERO ============ */
+    /* HERO */
     .hero { position: relative; padding-top: calc(var(--nav-h) + 80px); padding-bottom: 100px; overflow: hidden; }
     .hero-glow {
       position: absolute; top: -20%; right: -10%;
@@ -292,7 +257,6 @@
       text-wrap: pretty;
     }
     .hero-actions { margin-top: 40px; display: flex; flex-wrap: wrap; gap: 12px; }
-
     .trust-bar {
       margin-top: 64px; padding-top: 32px;
       border-top: 1px solid var(--line);
@@ -303,7 +267,7 @@
     .trust-bar dt { font-family: var(--font-display); font-size: 22px; font-weight: 800; letter-spacing: -0.02em; color: var(--ink); }
     .trust-bar dd { font-size: 13px; color: var(--ink-dim); line-height: 1.4; }
 
-    /* ============ ABOUT ============ */
+    /* ABOUT */
     .about { padding: var(--section-y) 0; background: var(--bg-alt); }
     .about-grid { display: grid; grid-template-columns: 300px 1fr; gap: 64px; align-items: start; }
     .about-photo {
@@ -311,11 +275,8 @@
       background: linear-gradient(160deg, #e8ddd0, #d4c8b8);
       box-shadow: 0 24px 60px -20px rgba(10, 10, 10, 0.2);
       position: sticky; top: calc(var(--nav-h) + 24px);
-      display: flex; align-items: center; justify-content: center;
-      font-family: var(--font-display); font-size: 72px; font-weight: 800;
-      color: white; letter-spacing: -0.04em;
     }
-    .about-photo img { width: 100%; height: 100%; object-fit: cover; }
+    .about-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .about-lead { font-size: clamp(17px, 1.8vw, 20px); line-height: 1.6; color: var(--ink-mid); max-width: 60ch; }
     .services { margin-top: 48px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
     .service {
@@ -328,7 +289,7 @@
     .service h3 { font-family: var(--font-display); font-size: 17px; font-weight: 700; letter-spacing: -0.02em; margin-top: 8px; margin-bottom: 6px; color: var(--ink); }
     .service p { font-size: 14px; color: var(--ink-dim); line-height: 1.55; }
 
-    /* ============ PROJECTS ============ */
+    /* PROJECTS */
     .projects { padding: var(--section-y) 0; }
     .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 40px; }
     .filter {
@@ -374,9 +335,9 @@
     .project-content h3 { font-family: var(--font-display); font-size: 17px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.3; color: var(--ink); margin-bottom: 6px; }
     .project-content p { font-size: 13.5px; color: var(--ink-dim); line-height: 1.5; }
 
-    /* ============ EXPERIENCE ============ */
+    /* EXPERIENCE */
     .experience { padding: var(--section-y) 0; background: var(--bg-alt); }
-    .timeline { list-style: none; position: relative; }
+    .timeline { list-style: none; }
     .timeline-item {
       display: grid; grid-template-columns: 200px 1fr; gap: 48px;
       padding: 36px 0; border-bottom: 1px solid var(--line-mid);
@@ -390,7 +351,7 @@
     .timeline-content li { position: relative; padding-left: 20px; font-size: 14.5px; color: var(--ink-mid); line-height: 1.55; }
     .timeline-content li::before { content: ''; position: absolute; left: 4px; top: 9px; width: 6px; height: 6px; border-radius: 50%; border: 1.5px solid var(--accent); }
 
-    /* ============ CONTACT ============ */
+    /* CONTACT */
     .contact { padding: calc(var(--section-y) + 20px) 0; background: var(--bg-dark); color: var(--ink-inverse); position: relative; overflow: hidden; }
     .contact::before {
       content: ''; position: absolute; top: -20%; left: 50%; transform: translateX(-50%);
@@ -411,14 +372,14 @@
     .copy-btn:hover { color: var(--ink-inverse); border-color: var(--ink-inverse); }
     .copy-btn.copied { color: #5eff9a; border-color: #5eff9a; }
 
-    /* ============ FOOTER ============ */
+    /* FOOTER */
     .footer { padding: 32px 0; background: var(--bg-dark); border-top: 1px solid var(--line-inverse); color: var(--ink-faint); font-size: 13px; }
     .footer-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
     .footer-links { display: flex; flex-wrap: wrap; gap: 20px; }
     .footer-links a { transition: color 0.2s ease; }
     .footer-links a:hover { color: var(--ink-inverse); }
 
-    /* ============ BACK TO TOP ============ */
+    /* BACK TO TOP */
     .back-to-top {
       position: fixed; right: 24px; bottom: 24px; width: 48px; height: 48px; border-radius: 50%;
       background: var(--ink); color: var(--bg);
@@ -430,31 +391,24 @@
     .back-to-top.show { opacity: 1; visibility: visible; transform: none; }
     .back-to-top:hover { background: var(--accent); }
 
-    /* ============ LEAD POPOVER (плашка связи) ============ */
+    /* LEAD POPOVER */
     .lead-popover {
       position: fixed; left: 24px; bottom: 24px; width: 340px;
       max-width: calc(100vw - 32px); z-index: 250;
-      background: #fff;
-      border: 1px solid var(--line-mid);
-      border-radius: var(--radius-lg);
-      padding: 20px;
+      background: #fff; border: 1px solid var(--line-mid);
+      border-radius: var(--radius-lg); padding: 20px;
       box-shadow: 0 24px 60px -16px rgba(10, 10, 10, 0.22), 0 4px 12px rgba(10, 10, 10, 0.06);
       opacity: 0; visibility: hidden;
       transform: translateY(24px) scale(0.96);
-      transition: opacity 0.35s cubic-bezier(.16,1,.3,1),
-                  transform 0.35s cubic-bezier(.16,1,.3,1),
-                  visibility 0.35s;
+      transition: opacity 0.35s cubic-bezier(.16,1,.3,1), transform 0.35s cubic-bezier(.16,1,.3,1), visibility 0.35s;
     }
     .lead-popover.open { opacity: 1; visibility: visible; transform: translateY(0) scale(1); }
-
     .lead-pop-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
     .lead-pop-status {
       display: inline-flex; align-items: center; gap: 8px;
       font-size: 11px; letter-spacing: 0.04em; text-transform: uppercase;
       color: var(--green); font-weight: 700;
     }
-    .lead-pop-status .status-dot { background: var(--green); }
-    .lead-pop-status .status-dot::after { border-color: var(--green); }
     .lead-pop-close {
       width: 28px; height: 28px; border-radius: 50%;
       border: 1px solid var(--line-mid); background: transparent;
@@ -463,33 +417,26 @@
       transition: background 0.2s ease, color 0.2s ease;
     }
     .lead-pop-close:hover { background: var(--line); color: var(--ink); }
-    .lead-pop-title {
-      font-family: var(--font-display); font-size: 17px; font-weight: 800;
-      letter-spacing: -0.02em; color: var(--ink); line-height: 1.25;
-    }
+    .lead-pop-title { font-family: var(--font-display); font-size: 17px; font-weight: 800; letter-spacing: -0.02em; color: var(--ink); line-height: 1.25; }
     .lead-pop-sub { font-size: 12.5px; color: var(--ink-dim); line-height: 1.45; margin-top: 5px; }
-
     .lead-topics { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; }
     .lead-topic-pill {
-      font-size: 12px; font-weight: 600;
-      color: var(--ink-dim); background: transparent;
-      border: 1px solid var(--line-mid); border-radius: var(--radius-pill);
-      padding: 5px 12px; cursor: pointer;
-      transition: all 0.2s ease;
+      font-size: 12px; font-weight: 600; color: var(--ink-dim);
+      background: transparent; border: 1px solid var(--line-mid);
+      border-radius: var(--radius-pill); padding: 5px 12px;
+      cursor: pointer; transition: all 0.2s ease;
     }
     .lead-topic-pill:hover { color: var(--ink); border-color: var(--ink-dim); }
     .lead-topic-pill.active { color: #fff; background: var(--ink); border-color: var(--ink); }
-
     .lead-input {
       width: 100%; margin-top: 12px; padding: 10px 13px;
-      border-radius: var(--radius-sm);
-      border: 1px solid var(--line-mid); background: var(--bg);
-      color: var(--ink); font-family: inherit; font-size: 13px; outline: none;
+      border-radius: var(--radius-sm); border: 1px solid var(--line-mid);
+      background: var(--bg); color: var(--ink);
+      font-family: inherit; font-size: 13px; outline: none;
       transition: border-color 0.2s ease, background 0.2s ease;
     }
     .lead-input::placeholder { color: var(--ink-faint); }
     .lead-input:focus { border-color: var(--accent); background: #fff; }
-
     .lead-actions { display: flex; align-items: center; gap: 8px; margin-top: 12px; }
     .lead-submit-btn {
       flex: 1; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
@@ -507,27 +454,23 @@
       cursor: pointer; transition: all 0.2s ease; white-space: nowrap;
     }
     .lead-mail-btn:hover { color: var(--ink); border-color: var(--ink-dim); background: var(--bg-alt); }
-
-    /* key-trigger в тексте About */
     .key-trigger {
       border-bottom: 1px dashed rgba(234, 88, 12, 0.6);
-      color: var(--ink);
-      cursor: pointer;
+      color: var(--ink); cursor: pointer;
       transition: color 0.2s ease, border-color 0.2s ease;
     }
     .key-trigger:hover { color: var(--accent); border-bottom-color: var(--accent); }
 
-    /* ============ REVEAL ============ */
+    /* REVEAL */
     .reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1); }
     .reveal.visible { opacity: 1; transform: none; }
-
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
       .reveal { opacity: 1; transform: none; }
       html { scroll-behavior: auto; }
     }
 
-    /* ============ RESPONSIVE ============ */
+    /* RESPONSIVE */
     @media (max-width: 960px) {
       :root { --section-y: 80px; }
       .nav-links { display: none; }
@@ -572,24 +515,15 @@
           </button>
           <div class="nav-dropdown" id="navDropdown" role="menu">
             <a href="https://t.me/weirdlummb" target="_blank" rel="noopener" role="menuitem">
-              <span class="label">
-                <span>Telegram</span>
-                <small>@weirdlummb · ответ в течение дня</small>
-              </span>
+              <span class="label"><span>Telegram</span><small>@weirdlummb · ответ в течение дня</small></span>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
             </a>
             <a href="mailto:lumbmgmt@gmail.com" role="menuitem">
-              <span class="label">
-                <span>Email</span>
-                <small>lumbmgmt@gmail.com</small>
-              </span>
+              <span class="label"><span>Email</span><small>lumbmgmt@gmail.com</small></span>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
             </a>
             <a href="https://saransk.hh.ru/resume/a5dde66bff0af970400039ed1f354248795971" target="_blank" rel="noopener" role="menuitem">
-              <span class="label">
-                <span>Резюме</span>
-                <small>Открыть на hh.ru</small>
-              </span>
+              <span class="label"><span>Резюме</span><small>Открыть на hh.ru</small></span>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
             </a>
           </div>
@@ -650,7 +584,10 @@
           <h2>Меня зовут Владимир</h2>
         </div>
         <div class="about-grid">
-          <div class="about-photo reveal" aria-hidden="true">ВК</div>
+          <!-- ✅ ФОТО ВОССТАНОВЛЕНО -->
+          <div class="about-photo reveal">
+            <img src="profile.jpg" alt="Владимир Кленин — дизайнер" loading="lazy" decoding="async">
+          </div>
           <div class="about-content reveal">
             <p class="about-lead">
               Мультидисциплинарный коммерческий дизайнер: закрываю задачи <span class="key-trigger" data-lead-topic="Дизайн под ключ" title="Нажмите — открою быструю связь">под&nbsp;ключ</span> — от идеи, айдентики и веб-интерфейсов до динамичного моушна, бизнес-презентаций и аналитической инфографики. Встраиваю генеративный ИИ в рабочий процесс, поэтому выдаю продакшн-качество быстрее классических пайплайнов.
@@ -699,6 +636,8 @@
         </div>
 
         <div class="projects-grid" id="projectsGrid">
+
+          <!-- 1. Поднебесье МГУ -->
           <a href="https://www.behance.net/gallery/224381599/podnebese-nastojaschego-mgu-(nastojaschee-podnebese)" target="_blank" rel="noopener" class="project-card reveal" data-cat="identity">
             <div class="project-image">
               <img src="https://mir-s3-cdn-cf.behance.net/projects/404/c1d2e7224381599.Y3JvcCwxMDIyLDc5OSwxODksNTYx.png" alt="Поднебесье Настоящего МГУ" loading="lazy" decoding="async">
@@ -711,6 +650,7 @@
             </div>
           </a>
 
+          <!-- 2. ШумГрант -->
           <a href="https://www.behance.net/gallery/222469923/shumgrant-centr-socialnogo-proektirovanija" target="_blank" rel="noopener" class="project-card reveal" data-cat="identity">
             <div class="project-image">
               <img src="https://mir-s3-cdn-cf.behance.net/projects/404/36d45c222469923.Y3JvcCwxNDAwLDEwOTUsMCwxMzYx.png" alt="ШумГрант — визуальная система" loading="lazy" decoding="async">
@@ -723,9 +663,10 @@
             </div>
           </a>
 
+          <!-- 3. LUMMB POSTER — ✅ ВОССТАНОВЛЕНО -->
           <a href="https://www.behance.net/gallery/161409101/LUMMB-POSTER-This-feelings" target="_blank" rel="noopener" class="project-card reveal" data-cat="posters">
             <div class="project-image">
-              <img src="https://mir-s3-cdn-cf.behance.net/projects/404/c5cde9161789105.63cab63529c4d.jpg" alt="LUMMB POSTER — This feelings" loading="lazy" decoding="async">
+              <img src="img/lummb-poster-this-feelings.webp" alt="LUMMB POSTER — This feelings" loading="lazy" decoding="async" style="object-position: center top">
               <span class="badge">Постер</span>
               <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></span>
             </div>
@@ -735,9 +676,10 @@
             </div>
           </a>
 
+          <!-- 4. Balcony — ✅ ВОССТАНОВЛЕНО -->
           <a href="https://www.behance.net/gallery/217430181/Balcony-lummb" target="_blank" rel="noopener" class="project-card reveal" data-cat="posters">
             <div class="project-image">
-              <img src="https://mir-s3-cdn-cf.behance.net/projects/404/c5cde9161789105.63cab63529c4d.jpg" alt="Balcony — визуальная концепция" loading="lazy" decoding="async">
+              <img src="img/balcony.webp" alt="Balcony — визуальная концепция" loading="lazy" decoding="async">
               <span class="badge">Фото</span>
               <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></span>
             </div>
@@ -747,6 +689,7 @@
             </div>
           </a>
 
+          <!-- 5. AI плакаты -->
           <a href="https://www.behance.net/gallery/251893725/serija-plaktov-(koncepcija)" target="_blank" rel="noopener" class="project-card reveal" data-cat="ai">
             <div class="project-image">
               <img src="https://mir-s3-cdn-cf.behance.net/projects/404/fc7f88251893725.Y3JvcCw3NTEsNTg3LDMyOSw5MjA.png" alt="Серия концептуальных плакатов" loading="lazy" decoding="async">
@@ -759,9 +702,10 @@
             </div>
           </a>
 
+          <!-- 6. Midjourney-пост — ✅ ВОССТАНОВЛЕНО -->
           <a href="https://www.behance.net/gallery/222475823/primer-oformlenija-posta-s-ispolzovaniem-MidJourney" target="_blank" rel="noopener" class="project-card reveal" data-cat="ai smm">
             <div class="project-image">
-              <img src="https://mir-s3-cdn-cf.behance.net/projects/404/fc7f88251893725.Y3JvcCw3NTEsNTg3LDMyOSw5MjA.png" alt="Оформление промо-поста с MidJourney" loading="lazy" decoding="async">
+              <img src="img/midjourney-post.webp" alt="Оформление промо-поста с MidJourney" loading="lazy" decoding="async">
               <span class="badge">AI + SMM</span>
               <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></span>
             </div>
@@ -771,9 +715,10 @@
             </div>
           </a>
 
-          <a href="#contact" class="project-card reveal" data-cat="smm" data-anchor>
+          <!-- 7. CyberX — ✅ ВОССТАНОВЛЕНО -->
+          <a href="#contact" class="project-card reveal" data-cat="smm">
             <div class="project-image">
-              <img src="https://mir-s3-cdn-cf.behance.net/projects/404/36d45c222469923.Y3JvcCwxNDAwLDEwOTUsMCwxMzYx.png" alt="CyberX Community" loading="lazy" decoding="async">
+              <img src="img/cyberx-community-2.webp" alt="CyberX Community" loading="lazy" decoding="async">
               <span class="badge">Esports SMM</span>
               <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></span>
             </div>
@@ -783,6 +728,7 @@
             </div>
           </a>
 
+          <!-- 8. i hate being here -->
           <a href="https://www.behance.net/gallery/161789105/i-hate-being-here-there-and-anyone-else" target="_blank" rel="noopener" class="project-card reveal" data-cat="posters">
             <div class="project-image">
               <img src="https://mir-s3-cdn-cf.behance.net/projects/404/c5cde9161789105.63cab63529c4d.jpg" alt="i hate being here, there and wherever else" loading="lazy" decoding="async">
@@ -794,6 +740,7 @@
               <p>Арт-дирекшн и экспериментальная графика.</p>
             </div>
           </a>
+
         </div>
       </div>
     </section>
@@ -934,7 +881,6 @@
     </svg>
   </button>
 
-  <!-- ============ LEAD POPOVER ============ -->
   <aside class="lead-popover" id="leadPopover" role="dialog" aria-label="Быстрая связь" aria-hidden="true">
     <div class="lead-pop-head">
       <span class="lead-pop-status">
@@ -968,41 +914,28 @@
       var prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       var NAV_H = parseInt(getComputedStyle(document.documentElement).getPropertyValue('--nav-h')) || 72;
 
-      /* ============================================================
-         1. УНИВЕРСАЛЬНЫЙ SMOOTH SCROLL ДЛЯ ВСЕХ ЯКОРЕЙ
-         Работает для навигации, логотипа, кнопки "наверх" и т.д.
-         ============================================================ */
+      /* Smooth scroll для всех якорей */
       document.addEventListener('click', function (e) {
         var link = e.target.closest('a[href^="#"]');
         if (!link) return;
         var href = link.getAttribute('href');
         if (!href) return;
-
-        // Логотип и пустой "#" → скролл в самый верх
         if (href === '#' || href === '#hero') {
-          // Разрешаем только для логотипа; для hero тоже наверх
           e.preventDefault();
           window.scrollTo({ top: 0, behavior: prefersReduced ? 'auto' : 'smooth' });
           closeMobileMenu();
           return;
         }
-
         var targetId = href.slice(1);
         var target = document.getElementById(targetId);
         if (!target) return;
-
         e.preventDefault();
         var rect = target.getBoundingClientRect();
         var y = rect.top + window.scrollY - NAV_H;
         window.scrollTo({ top: Math.max(0, y), behavior: prefersReduced ? 'auto' : 'smooth' });
-
-        // Закрываем мобильное меню, если открыто
         closeMobileMenu();
       });
 
-      /* ============================================================
-         2. ЛОГОТИП — всегда наверх
-         ============================================================ */
       var logoLink = document.getElementById('logoLink');
       if (logoLink) {
         logoLink.addEventListener('click', function (e) {
@@ -1011,9 +944,7 @@
         });
       }
 
-      /* ============================================================
-         3. REVEAL ON SCROLL
-         ============================================================ */
+      /* Reveal on scroll */
       var reveals = document.querySelectorAll('.reveal');
       if ('IntersectionObserver' in window && !prefersReduced) {
         var obs = new IntersectionObserver(function (entries) {
@@ -1029,9 +960,7 @@
         reveals.forEach(function (el) { el.classList.add('visible'); });
       }
 
-      /* ============================================================
-         4. NAV SCROLL + BACK TO TOP
-         ============================================================ */
+      /* Nav scroll + back to top */
       var nav = document.getElementById('nav');
       var backToTop = document.getElementById('backToTop');
       function onScroll() {
@@ -1044,19 +973,15 @@
         window.scrollTo({ top: 0, behavior: prefersReduced ? 'auto' : 'smooth' });
       });
 
-      /* ============================================================
-         5. МОБИЛЬНОЕ МЕНЮ
-         ============================================================ */
+      /* Мобильное меню */
       var burger = document.getElementById('burger');
       var mobileMenu = document.getElementById('mobileMenu');
-
       function closeMobileMenu() {
         if (!mobileMenu || !mobileMenu.classList.contains('open')) return;
         burger.setAttribute('aria-expanded', 'false');
         mobileMenu.classList.remove('open');
         document.body.style.overflow = '';
       }
-
       burger.addEventListener('click', function () {
         var open = burger.getAttribute('aria-expanded') === 'true';
         burger.setAttribute('aria-expanded', String(!open));
@@ -1064,34 +989,26 @@
         document.body.style.overflow = open ? '' : 'hidden';
       });
 
-      /* ============================================================
-         6. NAV DROPDOWN — кнопка "Связаться"
-         ============================================================ */
+      /* Nav dropdown */
       var navBtn = document.getElementById('navContactBtn');
       var navDrop = document.getElementById('navDropdown');
-
       navBtn.addEventListener('click', function (e) {
         e.stopPropagation();
         var open = navDrop.classList.toggle('open');
         navBtn.setAttribute('aria-expanded', String(open));
       });
-
       document.addEventListener('click', function (e) {
         if (!navDrop.contains(e.target) && e.target !== navBtn) {
           navDrop.classList.remove('open');
           navBtn.setAttribute('aria-expanded', 'false');
         }
       });
-
-      // Клики внутри дропдауна закрывают его
       navDrop.querySelectorAll('a').forEach(function (a) {
         a.addEventListener('click', function () {
           navDrop.classList.remove('open');
           navBtn.setAttribute('aria-expanded', 'false');
         });
       });
-
-      // Esc закрывает дропдаун и лид-поповер
       document.addEventListener('keydown', function (e) {
         if (e.key === 'Escape') {
           navDrop.classList.remove('open');
@@ -1100,19 +1017,16 @@
         }
       });
 
-      /* ============================================================
-         7. LEAD POPOVER — плашка связи
-         ============================================================ */
+      /* Lead popover */
       var leadPopover = document.getElementById('leadPopover');
       var leadClose = document.getElementById('leadClose');
       var leadSubmit = document.getElementById('leadSubmit');
       var leadInput = document.getElementById('leadInput');
       var leadMailBtn = document.getElementById('leadMailBtn');
       var leadTopicPills = document.querySelectorAll('.lead-topic-pill');
-
       var activeTopic = 'Проект';
-      var leadDismissed = false;  // закрыл вручную
-      var leadAutoShown = false;  // авто-показ уже сработал
+      var leadDismissed = false;
+      var leadAutoShown = false;
 
       function openLead(topic) {
         if (topic) {
@@ -1125,20 +1039,16 @@
         leadPopover.classList.add('open');
         leadPopover.setAttribute('aria-hidden', 'false');
       }
-
       function closeLead() {
         leadPopover.classList.remove('open');
         leadPopover.setAttribute('aria-hidden', 'true');
       }
-
       function updateLeadHref() {
         var text = 'Привет! Пишу по поводу: ' + activeTopic;
         var extra = leadInput.value.trim();
         if (extra) text += '. ' + extra;
         leadSubmit.href = 'https://t.me/weirdlummb?text=' + encodeURIComponent(text);
       }
-
-      // Пилюли тем
       leadTopicPills.forEach(function (pill) {
         pill.addEventListener('click', function () {
           activeTopic = pill.getAttribute('data-topic');
@@ -1146,18 +1056,12 @@
           updateLeadHref();
         });
       });
-
-      // Ввод текста
       leadInput.addEventListener('input', updateLeadHref);
       updateLeadHref();
-
-      // Кнопка закрытия
       leadClose.addEventListener('click', function () {
         leadDismissed = true;
         closeLead();
       });
-
-      // Кнопка Email в попапе — копируем адрес + открываем mailto
       leadMailBtn.addEventListener('click', function () {
         var email = 'lumbmgmt@gmail.com';
         function done() {
@@ -1171,18 +1075,13 @@
         }
         window.location.href = 'mailto:' + email;
       });
-
-      // Key-trigger в тексте About — открыть попап с темой
       document.querySelectorAll('.key-trigger').forEach(function (el) {
         el.addEventListener('click', function () {
           openLead(el.getAttribute('data-lead-topic') || 'Проект');
         });
       });
-
-      // АВТО-ПОКАЗ ПРИ СКРОЛЛЕ: после hero, но не чаще одного раза
       window.addEventListener('scroll', function () {
         if (leadAutoShown || leadDismissed) return;
-        // Показываем, когда пользователь прокрутил hero + чуть-чуть
         if (window.scrollY > window.innerHeight * 0.9) {
           leadAutoShown = true;
           setTimeout(function () {
@@ -1191,9 +1090,7 @@
         }
       }, { passive: true });
 
-      /* ============================================================
-         8. ФИЛЬТР ПРОЕКТОВ
-         ============================================================ */
+      /* Фильтр проектов */
       var filterBtns = document.querySelectorAll('.filter');
       var projectCards = document.querySelectorAll('.project-card[data-cat]');
       filterBtns.forEach(function (btn) {
@@ -1210,9 +1107,7 @@
         });
       });
 
-      /* ============================================================
-         9. COPY EMAIL
-         ============================================================ */
+      /* Копирование email */
       var copyBtn = document.getElementById('copyEmail');
       function fallbackCopy(text, cb) {
         var ta = document.createElement('textarea');
@@ -1243,9 +1138,7 @@
         });
       }
 
-      /* ============================================================
-         10. ACTIVE NAV LINK
-         ============================================================ */
+      /* Active nav link */
       var sections = ['about', 'projects', 'experience', 'contact'];
       var navLinks = document.querySelectorAll('.nav-links a[data-nav]');
       if ('IntersectionObserver' in window) {
