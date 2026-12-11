@@ -117,12 +117,14 @@
     .btn-ghost-inverse:hover { background: var(--ink-inverse); color: var(--bg-dark); border-color: var(--ink-inverse); }
     .btn-sm { padding: 10px 20px; font-size: 14px; }
 
-    /* STATUS BADGE */
+    /* STATUS BADGE — ОБНОВЛЕНО: больше воздуха */
     .status-badge {
-      display: inline-flex; align-items: center; gap: 10px;
-      padding: 8px 16px; border-radius: var(--radius-pill);
+      display: inline-flex; align-items: center; gap: 12px;
+      padding: 11px 22px; border-radius: var(--radius-pill);
       background: var(--green-soft); border: 1px solid rgba(21, 128, 61, 0.25);
       color: var(--green); font-size: 13px; font-weight: 600;
+      letter-spacing: 0.02em;
+      margin-bottom: 36px;
       transition: background 0.2s ease;
     }
     .status-badge:hover { background: rgba(21, 128, 61, 0.18); }
@@ -249,6 +251,7 @@
       font-size: clamp(40px, 7vw, 88px);
       font-weight: 800; letter-spacing: -0.05em; line-height: 1.02;
       color: var(--ink); text-wrap: balance;
+      margin: 0;
     }
     .hero-title em { font-style: italic; color: var(--accent); font-weight: 700; }
     .hero-lead {
@@ -554,7 +557,7 @@
             <span class="status-dot" aria-hidden="true"></span>
             Открыт для новых проектов
           </a>
-          <h1 class="hero-title">Дизайн, который <em>двигает</em> продукт вперёд</h1>
+          <h1 class="hero-title">Ну что, го <em>работать</em>?</h1>
           <p class="hero-lead">
             Мультидисциплинарный дизайнер с 8+ годами опыта. Закрываю задачи под ключ: от айдентики и веб-интерфейсов до моушна и AI-продакшна. Работаю с B2B, GovTech и агентствами.
           </p>
@@ -584,7 +587,6 @@
           <h2>Меня зовут Владимир</h2>
         </div>
         <div class="about-grid">
-          <!-- ✅ ФОТО ВОССТАНОВЛЕНО -->
           <div class="about-photo reveal">
             <img src="profile.jpg" alt="Владимир Кленин — дизайнер" loading="lazy" decoding="async">
           </div>
@@ -637,7 +639,6 @@
 
         <div class="projects-grid" id="projectsGrid">
 
-          <!-- 1. Поднебесье МГУ -->
           <a href="https://www.behance.net/gallery/224381599/podnebese-nastojaschego-mgu-(nastojaschee-podnebese)" target="_blank" rel="noopener" class="project-card reveal" data-cat="identity">
             <div class="project-image">
               <img src="https://mir-s3-cdn-cf.behance.net/projects/404/c1d2e7224381599.Y3JvcCwxMDIyLDc5OSwxODksNTYx.png" alt="Поднебесье Настоящего МГУ" loading="lazy" decoding="async">
@@ -650,7 +651,6 @@
             </div>
           </a>
 
-          <!-- 2. ШумГрант -->
           <a href="https://www.behance.net/gallery/222469923/shumgrant-centr-socialnogo-proektirovanija" target="_blank" rel="noopener" class="project-card reveal" data-cat="identity">
             <div class="project-image">
               <img src="https://mir-s3-cdn-cf.behance.net/projects/404/36d45c222469923.Y3JvcCwxNDAwLDEwOTUsMCwxMzYx.png" alt="ШумГрант — визуальная система" loading="lazy" decoding="async">
@@ -663,7 +663,6 @@
             </div>
           </a>
 
-          <!-- 3. LUMMB POSTER — ✅ ВОССТАНОВЛЕНО -->
           <a href="https://www.behance.net/gallery/161409101/LUMMB-POSTER-This-feelings" target="_blank" rel="noopener" class="project-card reveal" data-cat="posters">
             <div class="project-image">
               <img src="img/lummb-poster-this-feelings.webp" alt="LUMMB POSTER — This feelings" loading="lazy" decoding="async" style="object-position: center top">
@@ -676,7 +675,6 @@
             </div>
           </a>
 
-          <!-- 4. Balcony — ✅ ВОССТАНОВЛЕНО -->
           <a href="https://www.behance.net/gallery/217430181/Balcony-lummb" target="_blank" rel="noopener" class="project-card reveal" data-cat="posters">
             <div class="project-image">
               <img src="img/balcony.webp" alt="Balcony — визуальная концепция" loading="lazy" decoding="async">
@@ -689,7 +687,6 @@
             </div>
           </a>
 
-          <!-- 5. AI плакаты -->
           <a href="https://www.behance.net/gallery/251893725/serija-plaktov-(koncepcija)" target="_blank" rel="noopener" class="project-card reveal" data-cat="ai">
             <div class="project-image">
               <img src="https://mir-s3-cdn-cf.behance.net/projects/404/fc7f88251893725.Y3JvcCw3NTEsNTg3LDMyOSw5MjA.png" alt="Серия концептуальных плакатов" loading="lazy" decoding="async">
@@ -702,7 +699,6 @@
             </div>
           </a>
 
-          <!-- 6. Midjourney-пост — ✅ ВОССТАНОВЛЕНО -->
           <a href="https://www.behance.net/gallery/222475823/primer-oformlenija-posta-s-ispolzovaniem-MidJourney" target="_blank" rel="noopener" class="project-card reveal" data-cat="ai smm">
             <div class="project-image">
               <img src="img/midjourney-post.webp" alt="Оформление промо-поста с MidJourney" loading="lazy" decoding="async">
@@ -715,7 +711,6 @@
             </div>
           </a>
 
-          <!-- 7. CyberX — ✅ ВОССТАНОВЛЕНО -->
           <a href="#contact" class="project-card reveal" data-cat="smm">
             <div class="project-image">
               <img src="img/cyberx-community-2.webp" alt="CyberX Community" loading="lazy" decoding="async">
@@ -728,7 +723,6 @@
             </div>
           </a>
 
-          <!-- 8. i hate being here -->
           <a href="https://www.behance.net/gallery/161789105/i-hate-being-here-there-and-anyone-else" target="_blank" rel="noopener" class="project-card reveal" data-cat="posters">
             <div class="project-image">
               <img src="https://mir-s3-cdn-cf.behance.net/projects/404/c5cde9161789105.63cab63529c4d.jpg" alt="i hate being here, there and wherever else" loading="lazy" decoding="async">
@@ -914,7 +908,6 @@
       var prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       var NAV_H = parseInt(getComputedStyle(document.documentElement).getPropertyValue('--nav-h')) || 72;
 
-      /* Smooth scroll для всех якорей */
       document.addEventListener('click', function (e) {
         var link = e.target.closest('a[href^="#"]');
         if (!link) return;
@@ -944,7 +937,6 @@
         });
       }
 
-      /* Reveal on scroll */
       var reveals = document.querySelectorAll('.reveal');
       if ('IntersectionObserver' in window && !prefersReduced) {
         var obs = new IntersectionObserver(function (entries) {
@@ -960,7 +952,6 @@
         reveals.forEach(function (el) { el.classList.add('visible'); });
       }
 
-      /* Nav scroll + back to top */
       var nav = document.getElementById('nav');
       var backToTop = document.getElementById('backToTop');
       function onScroll() {
@@ -973,7 +964,6 @@
         window.scrollTo({ top: 0, behavior: prefersReduced ? 'auto' : 'smooth' });
       });
 
-      /* Мобильное меню */
       var burger = document.getElementById('burger');
       var mobileMenu = document.getElementById('mobileMenu');
       function closeMobileMenu() {
@@ -989,7 +979,6 @@
         document.body.style.overflow = open ? '' : 'hidden';
       });
 
-      /* Nav dropdown */
       var navBtn = document.getElementById('navContactBtn');
       var navDrop = document.getElementById('navDropdown');
       navBtn.addEventListener('click', function (e) {
@@ -1017,7 +1006,6 @@
         }
       });
 
-      /* Lead popover */
       var leadPopover = document.getElementById('leadPopover');
       var leadClose = document.getElementById('leadClose');
       var leadSubmit = document.getElementById('leadSubmit');
@@ -1090,7 +1078,6 @@
         }
       }, { passive: true });
 
-      /* Фильтр проектов */
       var filterBtns = document.querySelectorAll('.filter');
       var projectCards = document.querySelectorAll('.project-card[data-cat]');
       filterBtns.forEach(function (btn) {
@@ -1107,7 +1094,6 @@
         });
       });
 
-      /* Копирование email */
       var copyBtn = document.getElementById('copyEmail');
       function fallbackCopy(text, cb) {
         var ta = document.createElement('textarea');
@@ -1138,7 +1124,6 @@
         });
       }
 
-      /* Active nav link */
       var sections = ['about', 'projects', 'experience', 'contact'];
       var navLinks = document.querySelectorAll('.nav-links a[data-nav]');
       if ('IntersectionObserver' in window) {
